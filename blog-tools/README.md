@@ -107,9 +107,9 @@ Done:
 - [x] What percentage of women are 5′9″ or taller, and how many are single? (`percentage-of-women-5-9-or-taller`, 2026-11-23)
 - [x] Best states to find a man who makes six figures (`best-states-to-find-a-man-who-makes-six-figures`, 2026-11-25)
 - [x] How many people are bisexual? (`how-many-people-are-bisexual`, 2026-11-27)
+- [x] How many single gay men are there in the U.S.? (`how-many-single-gay-men`, 2026-11-30)
 
 To do, roughly in order:
-- [ ] How many single gay men are there in the U.S.? (and single lesbians; by age)
 - [ ] Dating within your religion: how big is the pool? (single Christian, Jewish, Muslim, Hindu, Buddhist and non-religious men and women, 25 to 35)
 - [ ] How many people gamble? (men vs women; what "doesn't gamble" does to a list)
 - [ ] What percentage of people are obese, by age? (and what "not obese" does to a list)
