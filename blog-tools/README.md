@@ -108,9 +108,9 @@ Done:
 - [x] Best states to find a man who makes six figures (`best-states-to-find-a-man-who-makes-six-figures`, 2026-11-25)
 - [x] How many people are bisexual? (`how-many-people-are-bisexual`, 2026-11-27)
 - [x] How many single gay men are there in the U.S.? (`how-many-single-gay-men`, 2026-11-30)
+- [x] Dating within your religion: how big is the pool? (`dating-within-your-religion`, 2026-12-04)
 
 To do, roughly in order:
-- [ ] Dating within your religion: how big is the pool? (single Christian, Jewish, Muslim, Hindu, Buddhist and non-religious men and women, 25 to 35)
 - [ ] How many people gamble? (men vs women; what "doesn't gamble" does to a list)
 - [ ] What percentage of people are obese, by age? (and what "not obese" does to a list)
 - [ ] How many men are athletic? (and why "athletic" is the least certain figure)
