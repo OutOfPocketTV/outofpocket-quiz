@@ -109,9 +109,9 @@ Done:
 - [x] How many people are bisexual? (`how-many-people-are-bisexual`, 2026-11-27)
 - [x] How many single gay men are there in the U.S.? (`how-many-single-gay-men`, 2026-11-30)
 - [x] Dating within your religion: how big is the pool? (`dating-within-your-religion`, 2026-12-04)
+- [x] How many people gamble? (`how-many-people-gamble`, 2026-12-07)
 
 To do, roughly in order:
-- [ ] How many people gamble? (men vs women; what "doesn't gamble" does to a list)
 - [ ] What percentage of people are obese, by age? (and what "not obese" does to a list)
 - [ ] How many men are athletic? (and why "athletic" is the least certain figure)
 - [ ] Dating within your race: how big is each pool? (single White, Black, Hispanic and Asian men and women, 25 to 35; neutral)
