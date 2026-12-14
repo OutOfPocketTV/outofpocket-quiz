@@ -112,9 +112,9 @@ Done:
 - [x] How many people gamble? (`how-many-people-gamble`, 2026-12-07)
 - [x] What percentage of people are obese, by age? (`percentage-of-people-obese-by-age`, 2026-12-09)
 - [x] How many men are athletic? (`how-many-men-are-athletic`, 2026-12-11)
+- [x] Dating within your race: how big is each pool? (`dating-within-your-race`, 2026-12-14)
 
 To do, roughly in order:
-- [ ] Dating within your race: how big is each pool? (single White, Black, Hispanic and Asian men and women, 25 to 35; neutral)
 - [ ] How many men over 35 have never been married and have no kids?
 - [ ] Age gaps by the numbers: single women 10 years younger vs single men your age
 - [ ] What makes a man top 1%? (combinations of height, income and single that land near 1%)
