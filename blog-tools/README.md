@@ -113,6 +113,7 @@ Done:
 - [x] What percentage of people are obese, by age? (`percentage-of-people-obese-by-age`, 2026-12-09)
 - [x] How many men are athletic? (`how-many-men-are-athletic`, 2026-12-11)
 - [x] Dating within your race: how big is each pool? (`dating-within-your-race`, 2026-12-14)
+- [x] Your dating year in numbers (`dating-year-in-numbers`, 2026-12-18)
 
 To do, roughly in order:
 - [ ] How many men over 35 have never been married and have no kids?
@@ -140,4 +141,3 @@ To do, roughly in order:
 - [ ] The 6-6-6 rule: how many men are 6 feet, earn six figures and are athletic? (say plainly that the meme's third six is not in any survey; use the athletic share only with its "least certain number" caveat)
 - [ ] How many people are still unmarried at 35, 40 and 45? (not-married share by single year of age; a snapshot, not the chance of marrying later, and say so)
 - [ ] Cities with the most men per woman (adult sex ratio by metro; all adults, since metro marriage figures are only broad patterns)
-- [ ] Your dating year in numbers (seasonal, December; ties into Dream Partner Wrapped and the yearly "Dating Wrapped" trend)
