@@ -114,10 +114,10 @@ Done:
 - [x] How many men are athletic? (`how-many-men-are-athletic`, 2026-12-11)
 - [x] Dating within your race: how big is each pool? (`dating-within-your-race`, 2026-12-14)
 - [x] Your dating year in numbers (`dating-year-in-numbers`, 2026-12-18)
+- [x] How many men over 35 have never been married and have no kids? (skipped: the data has who is married now, not who has ever been, and unmarried-with-no-kids by age is already in `single-with-no-kids`)
+- [x] Age gaps by the numbers (`age-gaps-by-the-numbers`, 2026-12-21)
 
 To do, roughly in order:
-- [ ] How many men over 35 have never been married and have no kids?
-- [ ] Age gaps by the numbers: single women 10 years younger vs single men your age
 - [ ] What makes a man top 1%? (combinations of height, income and single that land near 1%)
 - [ ] What makes a woman top 1%? (the same for women)
 - [ ] States with the lowest obesity rates (state obesity)
