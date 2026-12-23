@@ -116,9 +116,9 @@ Done:
 - [x] Your dating year in numbers (`dating-year-in-numbers`, 2026-12-18)
 - [x] How many men over 35 have never been married and have no kids? (skipped: the data has who is married now, not who has ever been, and unmarried-with-no-kids by age is already in `single-with-no-kids`)
 - [x] Age gaps by the numbers (`age-gaps-by-the-numbers`, 2026-12-21)
+- [x] What makes a man top 1%? (`what-makes-a-man-top-1-percent`, 2026-12-23)
 
 To do, roughly in order:
-- [ ] What makes a man top 1%? (combinations of height, income and single that land near 1%)
 - [ ] What makes a woman top 1%? (the same for women)
 - [ ] States with the lowest obesity rates (state obesity)
 - [ ] The most diverse U.S. cities for dating (metro race shares)

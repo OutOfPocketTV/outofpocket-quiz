@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://www.outofpocket.tv/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -201,6 +201,12 @@
   <url>
     <loc>https://www.outofpocket.tv/blog/age-gaps-by-the-numbers.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.outofpocket.tv/blog/what-makes-a-man-top-1-percent.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
