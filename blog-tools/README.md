@@ -118,9 +118,9 @@ Done:
 - [x] Age gaps by the numbers (`age-gaps-by-the-numbers`, 2026-12-21)
 - [x] What makes a man top 1%? (`what-makes-a-man-top-1-percent`, 2026-12-23)
 - [x] What makes a woman top 1%? (`what-makes-a-woman-top-1-percent`, 2026-12-25)
+- [x] States with the lowest obesity rates (`states-with-the-lowest-obesity-rates`, 2026-12-28)
 
 To do, roughly in order:
-- [ ] States with the lowest obesity rates (state obesity)
 - [ ] The most diverse U.S. cities for dating (metro race shares)
 - [ ] How many single women under 30 have no kids and aren't obese? (a common men's list, step by step)
 - [ ] How many single men under 30 make $75k? (the young-earner pool)
