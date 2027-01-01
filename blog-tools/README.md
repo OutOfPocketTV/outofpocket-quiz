@@ -120,6 +120,7 @@ Done:
 - [x] What makes a woman top 1%? (`what-makes-a-woman-top-1-percent`, 2026-12-25)
 - [x] States with the lowest obesity rates (`states-with-the-lowest-obesity-rates`, 2026-12-28)
 - [x] The most diverse U.S. cities for dating (`most-diverse-cities-for-dating`, 2026-12-30)
+- [x] New year, new standards: the one change that grows your pool most (`new-year-new-standards`, 2027-01-01)
 
 To do, roughly in order:
 - [ ] How many single women under 30 have no kids and aren't obese? (a common men's list, step by step)
@@ -136,7 +137,6 @@ To do, roughly in order:
 - [ ] Best U.S. cities to find a woman who makes six figures
 - [ ] How rare is a man who doesn't gamble and makes $100k? (gambling plus one other standard)
 - [ ] Valentine's Day: how many single people there are tonight (seasonal, February)
-- [ ] New year, new standards: the one change that grows your pool most (seasonal, January)
 - [ ] Is 5′10″ tall for a man? (where 5′10″ sits by age in the U.S. and in the tallest countries)
 - [ ] The 6-6-6 rule: how many men are 6 feet, earn six figures and are athletic? (say plainly that the meme's third six is not in any survey; use the athletic share only with its "least certain number" caveat)
 - [ ] How many people are still unmarried at 35, 40 and 45? (not-married share by single year of age; a snapshot, not the chance of marrying later, and say so)
